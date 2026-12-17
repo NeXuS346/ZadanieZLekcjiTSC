@@ -1,0 +1,21 @@
+.lewaStrona {
+    float: left;
+    box-shadow: 5px 5px 15px 5px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    width: 20%;
+}
+
+.prawaStrona {
+    width: 78%;
+    float: right;
+    box-shadow: 5px 5px 15px 5px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    height: 12rem;
+    padding: 1px;
+}
+
+#dodajButton {
+    height: 2rem;
+    width: 5rem;
+    background-color: orangered ;
+}
